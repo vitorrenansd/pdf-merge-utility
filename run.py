@@ -31,17 +31,5 @@ def unificar_pdfs():
         messagebox.showerror("Erro", str(e))
 
 
-root = tk.Tk()
-root.title("pdf-merge-utility")
-root.geometry("400x150")
-
-btn = tk.Button(
-    root,
-    text="Unificar PDFs",
-    command=unificar_pdfs,
-    width=30,
-    height=2
-)
-btn.pack(padx=20, pady=40)
-
-root.mainloop()
+print("\nPDF MERGE UTILITY - Please wait...")
+unificar_pdfs()
